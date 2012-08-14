@@ -1,1 +1,0 @@
-Welcome to the n98-magerun wiki!
