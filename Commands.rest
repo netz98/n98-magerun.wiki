@@ -15,12 +15,29 @@ Print database informations
 
     n98-magerun.phar database:info
 
+The command output looks like this::
+
+   host                     : localhost
+   username                 : root
+   password                 : mypassword
+   dbname                   : mydatabase
+   initStatements           : SET NAMES utf8
+   model                    : mysql4
+   type                     : pdo_mysql
+   pdoType                  : 
+   active                   : 1
+   PDO-Connection-String    : mysql:host=localhost;dbname=mydatabase
+   JDBC-Connection-String   : jdbc:mysql://localhost/wormatia_shop?username=root&password=mypassword
+
+
 Dump database
 """""""""""""""""""""""""""
 
-Direct dump with mysqldump::
+Direct dump with `mysqldump`::
 
     n98-magerun.phar database:dump
+
+The command will ask for the dump filename.
 
 Only the mysqldump command::
 
