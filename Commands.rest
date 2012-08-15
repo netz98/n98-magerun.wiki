@@ -27,7 +27,7 @@ The command output looks like this::
    pdoType                  : 
    active                   : 1
    PDO-Connection-String    : mysql:host=localhost;dbname=mydatabase
-   JDBC-Connection-String   : jdbc:mysql://localhost/wormatia_shop?username=root&password=mypassword
+   JDBC-Connection-String   : jdbc:mysql://localhost/mydatabase?username=root&password=mypassword
 
 
 Dump database
