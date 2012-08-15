@@ -1,9 +1,12 @@
 Usage / Commands
-----------------
+================
 
 All commands try to detect the current Magento root directory.
 If you have multiple magento installation you must change your working directory to
 the preferred installation.
+
+Database Commands
+-----------------
 
 Print database informations
 """""""""""""""""""""""""""
@@ -23,6 +26,9 @@ Only the mysqldump command::
 
     n98-magerun.phar database:dump --only-command
 
+Global Config Commands
+----------------------
+
 Generate local.xml file
 """""""""""""""""""""""
 
@@ -36,6 +42,9 @@ Dump global xml config
 ::
 
     n98-magerun.phar config:dump > extern_file.xml
+
+Cache Commands
+--------------
 
 List magento cache status
 """""""""""""""""""""""""
@@ -76,6 +85,9 @@ Enable magento cache
 
     n98-magerun.phar cache:enable
 
+Admin Commands
+--------------
+
 List admin users
 """"""""""""""""
 
@@ -89,6 +101,9 @@ Change admin user password
 ::
 
     n98-magerun.phar admin:user:change-password
+
+System Commands
+---------------
 
 Toggle maintenance mode
 """""""""""""""""""""""
@@ -114,6 +129,9 @@ Lists all installed modules with codepool and version
 ::
 
     n98-magerun.phar system:modules:list
+
+Developer Commands
+------------------
 
 Toogle Template Hints
 """""""""""""""""""""
