@@ -190,6 +190,8 @@ Toggle profiler for debugging a store::
 Toggle Symlinks
 """""""""""""""
 
+This command is useful if you work with a tool like modman which requires allowed symlinks.
+
 Allow usage of symlinks for a store-view::
 
     n98-magerun.phar dev:symlinks <store_code>
