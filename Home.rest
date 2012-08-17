@@ -3,3 +3,4 @@ Welcome to the n98-magerun wiki!
 - [[Installation and Update]]
 - [[Commands]]
 - [[Magento Installer]]
+- [[Add custom commands]]
