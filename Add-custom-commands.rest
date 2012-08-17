@@ -26,7 +26,7 @@ Example command:
 
   <?php
 
-  namespace MyCommands;
+  namespace MyCommandNamespace;
 
   use N98\Magento\Command\AbstractMagentoCommand;
   use Symfony\Component\Console\Input\InputInterface;
@@ -38,7 +38,7 @@ Example command:
       {
 	$this
 	    ->setName('foo')            
-	    ->setDescription('Foo test package')
+	    ->setDescription('Foo test command')
 	;
       }
 
