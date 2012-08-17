@@ -5,7 +5,8 @@ You can assign your own symfony2 commands to `n98-magerun`.
 
 The config file must be placed in your *home directory* with the name **~/.n98-magerun.yaml**.
 
-Example config:
+Config
+------
 
 .. code-block:: yaml
 
@@ -22,7 +23,8 @@ Example config:
       bar: zoz
 
 
-Example command:
+Example Command
+---------------
 
 .. code-block:: php
 
