@@ -24,8 +24,7 @@ Example command:
 
 .. code-block:: php
 
-
-<?php
+  <?php
 
   namespace MyCommands;
 
