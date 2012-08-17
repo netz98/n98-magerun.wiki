@@ -3,7 +3,7 @@ You can assign your own symfony2 commands to `n98-magerun`.
 1. Add the folder which contains your custom commands to the autoloader.
 2. Register Commands
 
-The config file must be placed in your home directory with the name `.n98-magerun.yaml`.
+The config file must be placed in your *home directory* with the name `~/.n98-magerun.yaml`.
 
 Example config:
 
