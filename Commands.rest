@@ -160,6 +160,15 @@ Lists all installed modules with codepool and version
 
     n98-magerun.phar system:modules:list
 
+Magento stores
+""""""""""""""
+
+Lists all store views.
+
+::
+
+    n98-magerun.phar system:store:list
+
 Developer Commands
 ------------------
 
