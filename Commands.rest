@@ -169,6 +169,15 @@ Lists all store views.
 
     n98-magerun.phar system:store:list
 
+Run Setup Scripts
+"""""""""""""""""
+
+Runs all setup scripts (no need to call frontend). This command is useful if you update your system with enabled maintenance mode.
+
+.. code-block:: bash
+
+    n98-magerun.phar system:run-setup-scripts
+
 Developer Commands
 ------------------
 
