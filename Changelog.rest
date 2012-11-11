@@ -32,3 +32,8 @@ Changelog
 ------
 
 * Added --stdout option to db:dump command by @cmuench.
+
+1.32.1
+------
+
+*  Fixed junit log error with missing error counter at testcase element. (Reported by @m4tthumphrey)
