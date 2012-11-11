@@ -1,0 +1,12 @@
+=========
+Changelog
+=========
+
+1.36.0
+------
+
+* Added project basesd config (pull request by @xanido)
+* Add readme when creating modules (pull request by @amenk)
+* Fix admin notifications (pull request by @amenk)
+* Magento 2 fixes (pull request by @amenk)
+* Feature mod readme from `sprankhub/Magento-Extension-Sample-Readme` (pull request by @amenk)
