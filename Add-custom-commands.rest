@@ -4,6 +4,7 @@ You can assign your own symfony2 commands to `n98-magerun`.
 2. Register Commands
 
 The config file must be placed in your *home directory* with the name **~/.n98-magerun.yaml**.
+It's also possible (since version 1.36.0) to place a config in *app/etc* folder of your magento installation. The project config can use the variable %root% to get magento root folder.
 
 Config
 ------
@@ -13,6 +14,9 @@ Config
   autoloaders:
     # Namespace => path to your libs
     MyCommandNamespace: /home/myuser/lib
+
+    # or in project based config i.e.: 
+    # MyCommandNamespace: %root%/lib
 
   commands:  
     customCommands:
