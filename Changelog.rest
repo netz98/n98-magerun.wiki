@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.37.0
+------
+
+Feature #47: Index runtime calculator (created by @cmuench)
+
 1.36.0
 ------
 
