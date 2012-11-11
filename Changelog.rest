@@ -27,3 +27,8 @@ Changelog
 
 * sys:url:list command by @fbrnc
 * config:get and config:set command by @xanido
+
+1.33.0
+------
+
+* Added --stdout option to db:dump command by @cmuench.
