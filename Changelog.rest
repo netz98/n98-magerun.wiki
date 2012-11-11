@@ -2,8 +2,13 @@
 Changelog
 =========
 
-1.37.0
-------
+1.37.1 (11.11.2012)
+-------------------
+
+* Hotfix - Admin commands broken
+
+1.37.0 (11.11.2012)
+-------------------
 
 Feature #47: Index runtime calculator (created by @cmuench)
 
