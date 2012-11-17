@@ -37,6 +37,9 @@ Example:
         - id: n98
           description: Tables starting with n98
           tables: n98*
+        - id: foo
+          description: Mix groups and single table names
+          tables: foo bar @log
         - id: development
           description: Removes logs and trade data so developers do not have to work with real customer data
           tables: @trade @stripped @n98
