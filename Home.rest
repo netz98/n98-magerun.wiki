@@ -5,3 +5,4 @@ Welcome to the n98-magerun wiki!
 - [[Commands]]
 - [[Magento Installer]]
 - [[Add custom commands]]
+- [[Install from source with Composer]]
