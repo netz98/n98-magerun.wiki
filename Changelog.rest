@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.38.0 (17.11.2012)
+-------------------
+
+* db:dump New option "--strip" to exclude tables or group of tables
+
 1.37.1 (11.11.2012)
 -------------------
 
