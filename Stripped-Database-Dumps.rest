@@ -22,6 +22,10 @@ Available Table Groups:
 * @trade Current trade data (customers and orders). You usally do not want those in developer systems.
 * @development Removes logs and trade data so developers do not have to work with real customer data
 
+See it in action:
+
+http://youtu.be/ttjZHY6vThs
+
 Add your own groups
 -------------------
 
