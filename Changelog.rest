@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.39.5  (01.12.2012)
+--------------------
+
+* Fix for issue #63 - Stripped db:dump for @sales group should not empty the sales_order_status* tables
+
 1.39.4  (29.11.2012)
 --------------------
 
