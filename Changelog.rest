@@ -3,6 +3,7 @@ Changelog
 =========
 
 1.39.6  (12.12.2012)
+--------------------
 
 * Fix for issue #64 "install command fails with PHP 5.4 / PHP Extensions 0 must be loaded"
 
