@@ -2,6 +2,15 @@
 Changelog
 =========
 
+1.40.0  (16.12.2012)
+
+* Added new commands "db:drop" and "uninstall"
+* Changed coloring of some command outputs
+* Replaced deleted mageLTS repos with magento-mirror
+* Added Magento 2 installer (experimental)
+* sys:setup:run command now clear cache automatically
+* Removed media/xmlconnect check in sys:check command
+
 1.39.6  (12.12.2012)
 --------------------
 
