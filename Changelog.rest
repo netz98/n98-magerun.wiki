@@ -3,6 +3,7 @@ Changelog
 =========
 
 1.40.0  (16.12.2012)
+--------------------
 
 * Added new commands "db:drop" and "uninstall"
 * Changed coloring of some command outputs
