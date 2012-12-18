@@ -2,6 +2,16 @@
 Changelog
 =========
 
+1.40.2  (16.12.2012)
+--------------------
+
+- Little fix for self-update command.
+
+1.40.1  (16.12.2012)
+--------------------
+
+- Issue #66 Undefined property in CheckCommand.php
+
 1.40.0  (16.12.2012)
 --------------------
 
