@@ -2,6 +2,21 @@
 Changelog
 =========
 
+1.41.2  (22.12.2012)
+--------------------
+
+- Little password validator bugfix and internal validation refactoring
+
+1.41.1  (22.12.2012)
+--------------------
+
+- Little email validator bugfix
+
+1.41.0  (22.12.2012)
+--------------------
+
+- Added new customer:create command
+
 1.40.2  (16.12.2012)
 --------------------
 
