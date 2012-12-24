@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.42.0  (24.12.2012)
+--------------------
+
+- New commands "customer:list" and "customer:change-password".
+
 1.41.2  (22.12.2012)
 --------------------
 
