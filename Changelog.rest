@@ -2,7 +2,12 @@
 Changelog
 =========
 
-1.44.1  (28.12.2012)
+1.44.2  (28.12.2012)
+--------------------
+
+- Added --on and --off options to "sys:maintenance" command.
+
+1.44.1  (29.12.2012)
 --------------------
 
 - Fire the adminhtml_cache_flush_all event before flushing the cache (by @aligent)
