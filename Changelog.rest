@@ -2,6 +2,16 @@
 Changelog
 =========
 
+1.44.1  (28.12.2012)
+--------------------
+
+- Fire the adminhtml_cache_flush_all event before flushing the cache (by @aligent)
+
+1.44.0  (28.12.2012)
+--------------------
+
+- New command "db:import"
+
 1.43.0  (25.12.2012)
 --------------------
 
