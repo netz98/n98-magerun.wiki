@@ -45,3 +45,5 @@ Add this to your config (see [[Config]]).
         - "system:check": "sys:check"
         - "system:info": "sys:info"
         - "system:maintenance": "sys:maintenance"
+
+See video: http://youtu.be/rBKAurUd6_0
