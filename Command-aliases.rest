@@ -18,6 +18,7 @@ Example:
      aliases:
         - "db:dump:time": "db:dump --add-time"
         - "ccc": "cache:clean config"
+        - "cf": "cache:flush"
 
 -------------------------------
 Register old deprecated aliases
