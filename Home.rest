@@ -3,7 +3,7 @@ Welcome to the n98-magerun wiki!
 - [[Changelog]]
 - [[Installation and Update]]
 - [[Commands]]
-  - [·[Command-Aliases]]
+  - [[Command Aliases]]
 - [[Magento Installer]]
 - [[Add custom commands]]
 - [[Install from source with Composer]]
