@@ -44,4 +44,4 @@ Add this to your config (see [[Config]]).
         - "system:website:list": "sys:website:list"
         - "system:check": "sys:check"
         - "system:info": "sys:info"
-        - system:maintenance: sys:maintenance
+        - "system:maintenance": "sys:maintenance"
