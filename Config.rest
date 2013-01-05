@@ -27,12 +27,12 @@ Config Example
 
    commands:
       customCommands:
-         - VendorPrefix\Magento\Command\MyCommand
-         - AnotherPrefix\FooCommand
-         - AnotherPrefix\BarCommand
-   aliases:
-     - "ccc": "cache:clean config"
-     - "customer:create:cmuench": "customer:create c.muench@netz98.de test123456 Christian Münch"
+        - VendorPrefix\Magento\Command\MyCommand
+        - AnotherPrefix\FooCommand
+        - AnotherPrefix\BarCommand
+      aliases:
+        - "ccc": "cache:clean config"
+        - "customer:create:cmuench": "customer:create c.muench@netz98.de test123456 Christian Münch"
 
 ------------------
 System Wide Config
