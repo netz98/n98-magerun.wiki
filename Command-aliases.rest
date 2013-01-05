@@ -30,7 +30,7 @@ Add this to your config (see [[Config]]).
    commands:
       aliases:
         - cache:clear: cache:flush
-        - db:console: db:console 
+        - database:console: db:console 
         - database:dump: db:dump
         - database:info: db:info
         - system:modules:list: dev:module:list
