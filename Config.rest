@@ -1,6 +1,6 @@
-******
+======
 Config
-******
+======
 
 n98-magerun can be extended and changed by configurations.
 
