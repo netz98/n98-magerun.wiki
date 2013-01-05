@@ -3,6 +3,7 @@ Changelog
 =========
 
 1.46.1  (05.01.2013)
+--------------------
 
 - Little fix for configuration loader
 
