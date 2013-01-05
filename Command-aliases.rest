@@ -8,7 +8,7 @@ The command alias feature was added with n98-magerun version 1.46.0
 Add a new alias
 ---------------
 
-Register new alias in your confguration.
+Register new alias in your confguration (see [[Config]]).
 
 Example:
 
@@ -22,6 +22,8 @@ Example:
 -------------------------------
 Register old deprecated aliases
 -------------------------------
+
+Add this to your config (see [[Config]]).
 
 .. code-block:: yaml
 
