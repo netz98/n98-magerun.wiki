@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.47.0  (07.01.2013)
+--------------------
+
+* New commands "dev:theme:list" and "dev:theme:duplicates"
+
 1.46.1  (05.01.2013)
 --------------------
 
