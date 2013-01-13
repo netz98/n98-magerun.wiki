@@ -2,6 +2,13 @@
 Changelog
 =========
 
+1.49.0  (13.01.2013)
+--------------------
+
+* Removed deprecated alias "system:check" -> Use sys:check
+* Added new options to dev:module:create "--add-composer", "--author-email", "--author-name"
+* Made readme generation optional by option "--add-readme"
+
 1.48.0  (08.01.2013)
 --------------------
 
