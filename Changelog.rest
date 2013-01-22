@@ -2,6 +2,16 @@
 Changelog
 =========
 
+1.51.0  (22.01.2013)
+--------------------
+
+* Added --junit-log option to dev:theme:duplicates command
+
+1.50.1  (18.01.2013)
+--------------------
+
+* Changed composer.json generation
+
 1.50.0  (14.01.2013)
 --------------------
 
