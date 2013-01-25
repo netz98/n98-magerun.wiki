@@ -1,0 +1,11 @@
+************
+Store Config
+************
+
+============================
+Disable E-Mail Communication
+============================
+
+.. code-block:: sh
+
+  n98-magerun.phar config:set system/smtp/disable 1
