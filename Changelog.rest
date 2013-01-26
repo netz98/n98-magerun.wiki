@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.51.1  (26.01.2013)
+--------------------
+
+* Fixed issue #74 : cache:flush throws warning (Thanks to @mystix)
+
 1.51.0  (22.01.2013)
 --------------------
 
