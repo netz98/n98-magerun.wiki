@@ -39,7 +39,7 @@ From source with composer
 
 #. Run cli.php::
 
-    php vendor/bin/n98-magerun
+    php bin/n98-magerun
 
 It's recommendet to install the .phar file system wide.
 
