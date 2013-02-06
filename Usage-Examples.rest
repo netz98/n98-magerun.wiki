@@ -9,3 +9,12 @@ Disable E-Mail Communication
 .. code-block:: sh
 
   n98-magerun.phar config:set system/smtp/disable 1
+
+======================
+Enable SSL in Frontend
+======================
+
+.. code-block:: sh
+
+  n98-magerun-dev config:set web/secure/use_in_frontend 1
+
