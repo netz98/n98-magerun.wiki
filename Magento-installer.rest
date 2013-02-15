@@ -13,6 +13,8 @@ Since version 1.1.0 we deliver a magento installer which does the following:
 
     n98-magerun.phar install
 
+See it in action: http://youtu.be/WU-CbJ86eQc
+
 
 Overwrite default settings
 """"""""""""""""""""""""""
