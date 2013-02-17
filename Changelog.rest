@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.52.0  (17.02.2013)
+--------------------
+
+* New encrypt/decrypt options for config:get and config:set commands. (Thanks to @ajbonner)
+
 1.51.1  (26.01.2013)
 --------------------
 
