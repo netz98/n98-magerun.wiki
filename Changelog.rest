@@ -5,6 +5,12 @@ Changelog
 1.53.0 (02.03.2013)
 -------------------
 
+* New command dev:db:log by @sparksoft
+* Fix for issue #88 MySQL Port number needed on db functions (dump/import) by @asalce
+
+1.53.0 (02.03.2013)
+-------------------
+
 * Updated symfony compontents to V2.2.0
 
 1.52.1 (17.02.2013)
