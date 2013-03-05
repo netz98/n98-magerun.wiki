@@ -2,6 +2,12 @@
 Changelog
 =========
 
+1.54.1 (05.03.2013)
+-------------------
+
+* Fixed issue #90 (commands that called others were broken) by updating symfony/console (v2.2.0 => 2.2.x-dev)
+
+
 1.53.0 (02.03.2013)
 -------------------
 
