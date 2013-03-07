@@ -2,6 +2,12 @@
 Changelog
 =========
 
+1.54.2 (07.03.2013)
+-------------------
+
+* #94: Fix: Lots of strict standards warnings
+* #93: Fix: Fatal error when displaying error messages
+
 1.54.1 (05.03.2013)
 -------------------
 
