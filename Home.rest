@@ -9,3 +9,7 @@ Welcome to the n98-magerun wiki!
 - [[Add custom commands]]
 - [[Install from source with Composer]]
 - [[Usage-Examples]]
+
+For Developers:
+
+- [[Release-Process]]
