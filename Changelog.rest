@@ -2,6 +2,12 @@
 Changelog
 =========
 
+1.55.0 (23.03.2013)
+-------------------
+
+* New commands sys:cron:run and sys:cron:history (issue #83)
+* Added --on, --off, --global option to some config command
+
 1.54.3 (12.03.2013)
 -------------------
 
