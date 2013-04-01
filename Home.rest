@@ -12,4 +12,4 @@ Welcome to the n98-magerun wiki!
 
 For Developers:
 
-- [[Release-Process]]
+- [[Release-process-(n98-magerun-QA-Team)]]
