@@ -1,12 +1,18 @@
+====================
+Distribution process
+====================
+
+***
 You
-===
+***
 
 * Merge develop branch
 * Add your features
 * Send us an pull request
 
+**
 We
-==
+**
 
 * We check your code
 * If it's valid we deploy it in next n98-magerun version.
