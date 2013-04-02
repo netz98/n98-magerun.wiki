@@ -23,7 +23,7 @@ You need PHPUnit to run the tests.
 If you don't have PHPUnit installed on your system you can use the following command to install all test tools
 at once.
 
-..code-block:: sh
+.. code-block:: sh
 
    composer.phar --dev install
 
