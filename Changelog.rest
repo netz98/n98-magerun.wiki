@@ -6,9 +6,10 @@ Changelog
 -------------------
 
 * Issue #87 - Add option to create magento module with sql folder
-   - new option --add-setup for dev:module:create command
+  (new option --add-setup for dev:module:create command)
 * dev:log:size command - Do not prompt if no log file exists.
 * Moved composer from src folder in vendor (update with composer.phar)
+* Added test framework
 
 1.57.0 (01.04.2013)
 -------------------
