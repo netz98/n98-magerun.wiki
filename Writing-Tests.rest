@@ -37,6 +37,7 @@ Example Test
 ============
 
 Test should be placed in "tests" folder according to it's structure in src folder.
+To prevent naming conflicts you should place test class in same namespace as the class to test.
 
 Example:
 
