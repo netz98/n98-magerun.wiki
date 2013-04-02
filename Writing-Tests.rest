@@ -13,7 +13,9 @@ which can be used to run tests.
 
 i.e.
 
-export N98_MAGERUN_TEST_MAGENTO_ROOT=/home/myinstallation
+.. code-block:: sh
+
+   export N98_MAGERUN_TEST_MAGENTO_ROOT=/home/myinstallation
 
 =========
 Run Tests
