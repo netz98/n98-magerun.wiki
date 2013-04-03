@@ -61,10 +61,16 @@ Example:
           $command = $this->getApplication()->find('cache:list');
 
           $commandTester = new CommandTester($command);
-          $commandTester->execute(array('command' => $command->getName()));
+          $commandTester->execute(
+              array(
+                  'command' => $command->getName()
+                  /* add options and arguments here    */
+                  /* 'my-argument' => 'argument-value' */
+                  /* '--my-option' => 'option-value'   */
+              )
+          );
 
           $this->assertRegExp('/config/', $commandTester->getDisplay());
           $this->assertRegExp('/collections/', $commandTester->getDisplay());
        }
    }
-
