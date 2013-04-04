@@ -63,3 +63,26 @@ Example Command
       }
 
   }
+
+
+Run an existing command in a command
+------------------------------------
+
+.. code-block:: php
+
+   <?php
+ 
+   $input = new StringInput('cache:flush');
+ 
+   // ensure that n98-magerun doesn't stop after first command
+   $this->getApplication()->setAutoExit(false);
+ 
+   // without output
+   $this->getApplication()->run($input, new NullOutput());
+ 
+   // with output
+   $this->getApplication()->run($input, $output);
+ 
+   // reactivate auto-exit
+   $this->getApplication()->setAutoExit(true);
+
