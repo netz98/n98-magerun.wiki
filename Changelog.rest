@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.60.1 (06.04.2013)
+-------------------
+
+* Fix for issue #108: dev:ide:phpstorm:meta does not detect some aliases
+
 1.60.0 (05.04.2013)
 -------------------
 
