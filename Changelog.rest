@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.61.2 (08.04.2013)
+-------------------
+
+* "dev:ide:phpstorm:meta" command: Disabled resource helper generation for old Magento versions.
+
 1.61.1 (08.04.2013)
 -------------------
 
