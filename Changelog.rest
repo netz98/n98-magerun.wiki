@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.61.1 (08.04.2013)
+-------------------
+
+* Fix for "dev:ide:phpstorm:meta" command for Magento CE <= 1.5 -> File generation and --stdout parameter
+
 1.61.0 (07.04.2013)
 -------------------
 
