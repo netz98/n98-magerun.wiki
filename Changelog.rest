@@ -2,6 +2,14 @@
 Changelog
 =========
 
+1.62.0 (14.04.2013)
+-------------------
+
+* New command "script" to run multiple commands in one session (Issue #117)
+* Updated composer dependencies.
+* #57 - local-config:generate should wrap values in CDATA
+* #118 Fixes for dev console
+
 1.61.3 (09.04.2013)
 -------------------
 
