@@ -2,6 +2,12 @@
 Changelog
 =========
 
+1.62.1 (14.04.2013)
+-------------------
+
+* UNIX Pipe support for script command.
+* Fix for #119 sys:check does not detect Zend Optcode Cache
+
 1.62.0 (14.04.2013)
 -------------------
 
