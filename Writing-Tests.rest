@@ -17,6 +17,8 @@ i.e.
 
    export N98_MAGERUN_TEST_MAGENTO_ROOT=/home/myinstallation
 
+**Don't use a production environment!**
+
 =========
 Run Tests
 =========
