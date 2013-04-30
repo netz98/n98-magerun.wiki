@@ -58,8 +58,11 @@ Example Command
       */
       protected function execute(InputInterface $input, OutputInterface $output)
       {
-	var_dump($this->getCommandConfig());
-	$output->writeln(__DIR__ . ' -> ' . __CLASS__);
+        $this->detectMagento($output);
+        if ($this->initMagento()) {
+	   var_dump($this->getCommandConfig());
+	   $output->writeln(__DIR__ . ' -> ' . __CLASS__);
+        }
       }
 
   }
@@ -85,4 +88,3 @@ Run an existing command in a command
  
    // reactivate auto-exit
    $this->getApplication()->setAutoExit(true);
-
