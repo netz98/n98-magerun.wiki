@@ -2,7 +2,7 @@
 Changelog
 =========
 
-1.63.0 (01.05.2013)
+1.64.0 (01.05.2013)
 -------------------
 
 * Added BaseURL, cookie domain verification to sys:check command
