@@ -2,6 +2,13 @@
 Changelog
 =========
 
+1.63.0 (01.05.2013)
+-------------------
+
+* Added BaseURL, cookie domain verification to sys:check command
+* Added vendors to sys:info command
+* Updated composer dependencies
+
 1.63.0 (22.04.2013)
 -------------------
 
