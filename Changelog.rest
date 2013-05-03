@@ -2,6 +2,13 @@
 Changelog
 =========
 
+1.65.0 (03.05.2013)
+-------------------
+
+* Added new global option --root-dir to explicit set magento root folder.
+* Fixed issue #130 - Remove DEFINER statements from db dumps
+* install command: Changed download URL of magento-mirror-1.4 and magento-mirror-1.5
+
 1.64.1 (01.05.2013)
 -------------------
 
