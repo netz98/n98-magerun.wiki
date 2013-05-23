@@ -13,6 +13,7 @@ Example:
 
    $ n98-magerun.phar database:dump --strip="dataflow_batch_export unimportant_module_* @log @stripped"
 
+
 Available Table Groups:
 
 * @log Log tables
@@ -23,9 +24,11 @@ Available Table Groups:
 * @trade Current trade data (customers and orders). You usually do not want those in developer systems.
 * @development Removes logs and trade data so developers do not have to work with real customer data
 
+
 See it in action:
 
 http://youtu.be/ttjZHY6vThs
+
 
 Add your own groups
 -------------------
