@@ -2,6 +2,15 @@
 Changelog
 =========
 
+1.69.0 (11.06.2013)
+-------------------
+
+* New command dev:setup:script:attribute to generate attribute setup scripts (by Dusan Lukic, Alan Storm)
+* db:dump --strip: Added enterprise tables (by Alexander Menk)
+* config:get New --update-script option (by Alexander Menk)
+* Fixed fatal error if /tmp/magento exists and magerun was started outside of Magento Root. (by Christian Münch)
+* Script command: Ask for variable value (by Christian Münch)
+
 1.68.1 (20.05.2013)
 -------------------
 
