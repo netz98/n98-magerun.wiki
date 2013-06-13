@@ -5,7 +5,7 @@
 5. Build phars by calling `phing`
 6. Push develop
 7. Check Travis Build Status
-8. Merge develop into master
+8. Merge `develop` into `master`
 9. Commit and create tag
 10. Update [[Changelog]]
 11. Tweet it :-)
