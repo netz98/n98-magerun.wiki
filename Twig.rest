@@ -16,9 +16,9 @@ Define a baseDir:
     baseDirs:
       - path/to/my/twig/templates
 
----------
-Variables
----------
+--------------------------------
+Variables And Template Structure
+--------------------------------
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 Command dev:module:create
@@ -53,3 +53,16 @@ authorEmail
 
 description
   String: Description of the module
+
+| twig
+| └── dev
+|     └── module
+|         └── create
+|             ├── app
+|             │   └── etc
+|             │       └── modules
+|             │           ├── config.twig
+|             │           ├── definition.twig
+|             │           └── readme.twig
+|             ├── composer.twig
+|             └── modman.twig
