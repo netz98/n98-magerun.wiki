@@ -6,7 +6,6 @@ Welcome to the n98-magerun wiki!
 - [[Commands]]
 - [[Command Aliases]]
 - [[Magento Installer]]
-- [[Add custom commands]]
 - [[Install from source with Composer]]
 - [[Usage-Examples]]
 - [[File System Permissions]]
@@ -15,4 +14,7 @@ For Developers:
 
 - [[Contribution Process]]
 - [[Writing-Tests]]
+- [[Add custom commands]]
+- [[Helpers]]
+- [[Twig]]
 - [[Release-process-(n98-magerun-QA-Team)]]
