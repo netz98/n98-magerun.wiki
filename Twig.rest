@@ -15,3 +15,41 @@ Define a baseDir:
   twig:
     baseDirs:
       - path/to/my/twig/templates
+
+---------
+Variables
+---------
+
+~~~~~~~~~~~~~~~~~~~~~~~~~
+Command dev:module:create
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+vendorNamespace
+  String -> Vendor name like "N98"
+
+moduleName
+  String -> Your defined module name
+
+codePool
+  String -> i.e. "local"
+
+createBlocks
+  Bool -> should blocks be created?
+
+createModels
+  Bool -> should models be created?
+
+createHelpers
+  Bool -> should helpers be created?
+
+createSetup
+  Bool -> should a setup be created?
+
+authorName
+  String: Name of author
+
+authorEmail     
+  String: Email of author
+
+description
+  String: Description of the module
