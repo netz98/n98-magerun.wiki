@@ -70,11 +70,12 @@ description
 
 You can define your own files for a new module by configuration:
 
-.. code-block: yml
+.. code-block: yaml
 
-  N98\Magento\Command\Developer\Module\CreateCommand:
-    additionalFiles:
-      "dev/module/create/app/doc/index.de.twig": "{{moduleDir}}/doc/index.de.rst"
+   N98\Magento\Command\Developer\Module\CreateCommand:
+     additionalFiles:
+       "dev/module/create/app/myfolder/test.twig": "{{moduleDir}}/myfolder/test.txt"
+
 
 The first part is the twig template and the second part is the target filenanme inside the new module.
 You can use every Twig variable (like {{moduleName}}) inside the path of the target file.
