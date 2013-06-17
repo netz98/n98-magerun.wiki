@@ -8,7 +8,7 @@ To render Twig templates we offer a twig console helper. See [[Helpers]] for mor
 All Twig templates which are bundled inside the .phar file can be found in the folder "res/twig".
 You can define your own Twig templates by providing a Twig base folder in your ~/.n98-magerun.yaml (for other configs options see [[Config]]).
 
-Define a baseDir:
+Define one or more baseDirs:
 
 .. code-block:: yaml
 
