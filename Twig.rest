@@ -82,3 +82,5 @@ You can define your own files for a new module by configuration:
 The first part is the twig template and the second part is the target filenanme inside the new module.
 You can use every Twig variable (like {{moduleName}}) inside the path of the target file.
 Additionally there are two variables to define for the root path of the magento installation (**{{rootDir}}**) and the beginning of the module (**{{moduleDir}}**).
+
+You can overwrite existing files by creating a file with the same name inside your twig folder (see baseDir settings at the begin of page).
