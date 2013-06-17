@@ -54,15 +54,28 @@ authorEmail
 description
   String: Description of the module
 
-| twig
-| └── dev
-|     └── module
-|         └── create
-|             ├── app
-|             │   └── etc
-|             │       └── modules
-|             │           ├── config.twig
-|             │           ├── definition.twig
-|             │           └── readme.twig
-|             ├── composer.twig
-|             └── modman.twig
+  | twig
+  | └── dev
+  |     └── module
+  |         └── create
+  |             ├── app
+  |             │   └── etc
+  |             │       └── modules
+  |             │           ├── config.twig
+  |             │           ├── definition.twig
+  |             │           └── readme.twig
+  |             ├── composer.twig
+  |             └── modman.twig
+
+
+You can define your own files for a new module by configuration:
+
+.. code-block: yml
+
+  N98\Magento\Command\Developer\Module\CreateCommand:
+    additionalFiles:
+      "dev/module/create/app/doc/index.de.twig": "{{moduleDir}}/doc/index.de.rst"
+
+The first part is the twig template and the second part is the target filenanme inside the new module.
+You can use every Twig variable (like {{moduleName}}) inside the path of the target file.
+Additionally there are two variables to define for the root path of the magento installation (**{{rootDir}}**) and the beginning of the module (**{{moduleDir}}**).
