@@ -2,7 +2,7 @@
 Twig Support
 ============
 
-n98-magerun offers Twig support for i.e. code generation of new new modules.
+n98-magerun offers `Twig <http://twig.sensiolabs.org/>`_ support for i.e. code generation of new new modules.
 To render Twig templates we offer a twig console helper. See [[Helpers]] for more informations.
 
 All Twig templates which are bundled inside the .phar file can be found in the folder "res/twig".
