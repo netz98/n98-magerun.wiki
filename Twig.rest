@@ -54,18 +54,20 @@ authorEmail
 description
   String: Description of the module
 
-  | twig
-  | └── dev
-  |     └── module
-  |         └── create
-  |             ├── app
-  |             │   └── etc
-  |             │       └── modules
-  |             │           ├── config.twig
-  |             │           ├── definition.twig
-  |             │           └── readme.twig
-  |             ├── composer.twig
-  |             └── modman.twig
+.. code-block:: plain
+
+   twig
+   └── dev
+       └── module
+           └── create
+               ├── app
+               │   └── etc
+               │       └── modules
+               │           ├── config.twig
+               │           ├── definition.twig
+               │           └── readme.twig
+               ├── composer.twig
+               └── modman.twig
 
 
 You can define your own files for a new module by configuration:
