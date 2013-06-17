@@ -70,7 +70,7 @@ description
 
 You can define your own files for a new module by configuration:
 
-.. code-block: yaml
+.. code-block:: yaml
 
    N98\Magento\Command\Developer\Module\CreateCommand:
      additionalFiles:
