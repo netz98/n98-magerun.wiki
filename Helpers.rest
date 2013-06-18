@@ -58,3 +58,9 @@ Renders a Twig Template. See [[Twig]] for configuration options.
 .. code-block:: php
 
   $this->getHelper('twig')->render('template_name.twig', array('var1' => 'value1');
+
+Render Twig code directly.
+
+.. code-block:: php
+
+  $this->getHelper('twig')->renderString('{{description | lower}} {{var1}}', array('var1' => 'value1');
