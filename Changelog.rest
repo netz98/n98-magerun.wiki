@@ -2,6 +2,16 @@
 Changelog
 =========
 
+1.70.2 (19.06.2013)
+-------------------
+
+* Fixed bug #163: Task dev:module:create Missing question mark
+
+1.70.1 (19.06.2013)
+-------------------
+
+* Fixed bug #163: Task dev:module:create generates invalid XML code
+
 1.70.0 (17.06.2013)
 -------------------
 
