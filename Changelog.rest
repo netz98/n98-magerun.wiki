@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.70.3 (19.06.2013)
+-------------------
+
+* Recursively create non existing folders in dev:module:create command for additional files.
+
 1.70.2 (19.06.2013)
 -------------------
 
