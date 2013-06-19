@@ -9,7 +9,7 @@ Welcome to the n98-magerun wiki!
 - [[Install from source with Composer]]
 - [[Usage-Examples]]
 - [[File System Permissions]]
-- [[3th Party Magerun Projects]]
+- [[3rd Party Magerun Projects]]
 For Developers:
 
 - [[Contribution Process]]
