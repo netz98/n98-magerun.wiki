@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.70.7 (23.06.2013)
+-------------------
+
+* Install command: Fixed problem with sample data and current composer downloader
+
 1.70.6 (22.06.2013)
 -------------------
 
