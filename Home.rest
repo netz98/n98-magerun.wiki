@@ -4,6 +4,7 @@ Welcome to the n98-magerun wiki!
 - [[Installation and Update]]
 - [[Config]]
 - [[Commands]]
+- [[Command Reference]]
 - [[Command Aliases]]
 - [[Magento Installer]]
 - [[Install from source with Composer]]
