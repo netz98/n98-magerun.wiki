@@ -2,6 +2,12 @@
 Changelog
 =========
 
+1.71.0 (06.07.2013)
+-------------------
+
+* Performance improvements for customer:create:dummy (by @lukenm)
+* Fixed issue #168 Script feature initialises magento
+
 1.70.7 (23.06.2013)
 -------------------
 
