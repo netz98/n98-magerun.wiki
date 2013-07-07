@@ -88,3 +88,7 @@ Run an existing command in a command
  
    // reactivate auto-exit
    $this->getApplication()->setAutoExit(true);
+
+
+Since version 1.72.0 it's possible to stucture commands in modules.
+See [[Modules]].
