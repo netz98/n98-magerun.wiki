@@ -11,7 +11,7 @@ Example n98-magerun.yaml:
 
 ``` yaml
 autoloaders:
-  - MyNamespace: %module%/src
+  MyNamespace: %module%/src
 
 commands:
   customCommands:
