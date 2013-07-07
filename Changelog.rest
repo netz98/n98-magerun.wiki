@@ -2,6 +2,11 @@
 Changelog
 =========
 
+1.72.0 (07.07.2013)
+-------------------
+
+* Module system to add own commands (by @cmuench)
+
 1.71.0 (06.07.2013)
 -------------------
 
