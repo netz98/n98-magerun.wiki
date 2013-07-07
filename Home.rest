@@ -3,7 +3,6 @@ Welcome to the n98-magerun wiki!
 - [[Changelog]]
 - [[Installation and Update]]
 - [[Config]]
-- [[Commands]]
 - [[Modules]]
 - [[Command Reference]]
 - [[Command Aliases]]
