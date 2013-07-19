@@ -1,6 +1,9 @@
 A Chef cookbook to install and configure n98-magerun.phar
   https://github.com/rjocoleman/magerun-chef
 
+A Chef cookbook to install and use n98-magerun.phar via an LWRP
+  https://github.com/ffuenf/chef-magerun
+
 A Puppet module to install and configure n98-magerun.phar
   https://github.com/cmuench/puppet-n98magerun
 
