@@ -4,6 +4,7 @@
 * Detect Magento inside of modman folders (reads .basedir file) (by Christian Münch).
 * Bugfix in dev:setup:script:attribute command. (by Martin Schultheiss)
 * Bugfix #182: db:dump --strip help missing (list of groups)
+* Updated dependencies
 
 1.72.0 (07.07.2013)
 -------------------
