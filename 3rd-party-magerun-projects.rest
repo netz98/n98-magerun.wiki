@@ -25,3 +25,10 @@ MageRun Addons by Kalen Jordan
 
 MageRun Addons by Christian Münch
   https://github.com/cmuench/cmuench-magerun-addons/
+
+---------
+Tutorials
+---------
+
+A “flash” Magento Quickies series on the powerful N98-Magerun command line tool.
+  http://alanstorm.com/category/magento#magerun
