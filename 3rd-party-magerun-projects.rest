@@ -1,6 +1,6 @@
-============
+------------
 Provisioning
-============
+------------
 
 A Chef cookbook to install and configure n98-magerun.phar
   https://github.com/rjocoleman/magerun-chef
@@ -14,9 +14,9 @@ A Puppet module to install and configure n98-magerun.phar
 Simple shell install script for n98-magerun
   https://github.com/technodelight/magerun_shell_script_installer
 
-=======
+-------
 Modules
-=======
+-------
 
 MageRun Addons by Kalen Jordan
   https://github.com/kalenjordan/magerun-addons
