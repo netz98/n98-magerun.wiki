@@ -18,6 +18,8 @@ Simple shell install script for n98-magerun
 Modules
 -------
 
+For installation see: [[Modules]]
+
 MageRun Addons by Kalen Jordan
   https://github.com/kalenjordan/magerun-addons
 
