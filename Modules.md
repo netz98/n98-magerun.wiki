@@ -76,3 +76,26 @@ There are currently three possible base folders where you can place your modules
 * ~/.n98-magerun/modules
 * MAGENTO_ROOT/lib/n98-magerun/modules
 
+## Module Best Practices
+
+Modules are available since version 1.72.0.
+
+### If your Command needs a minimal n98-magerun version...
+
+Add this method to your command:
+
+i.e. 1.74.1
+
+``` php
+<?php
+
+// ...
+
+/**
+ * @return bool
+ */
+public function isEnabled()
+{
+    return version_compare($this->getApplication()->getVersion(), '1.74.1', '>=');
+}    
+```
