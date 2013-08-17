@@ -14,6 +14,13 @@ A Puppet module to install and configure n98-magerun.phar
 Simple shell install script for n98-magerun
   https://github.com/technodelight/magerun_shell_script_installer
 
+----------
+Deployment
+----------
+
+Magento Development and Deployment Toolkit using Phing.
+  https://github.com/degdigital/Phingento
+
 -------
 Modules
 -------
