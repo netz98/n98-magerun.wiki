@@ -7,6 +7,47 @@ http://symfony.com/doc/current/components/console/introduction.html#console-help
 
 n98-magerun comes with a list of special helpers for the command line.
 
+---------------
+Database Helper
+---------------
+
+Run DB-Query:
+
+.. code-block:: php
+
+  $db = $this->getHelper('database')->getConnection($output);
+  $db->query('DELETE FROM foo');
+
+Get all tables:
+
+.. code-block:: php
+
+  $tables = $this->getHelper('database')->getTables();
+
+Check MySQL Privileges:
+
+.. code-block:: php
+
+  $hasPrivileges = $this->getHelper('database')->mysqlUserHasPrivilege('select');
+
+Get MySQL Connection String (for external MySQL cli client)
+
+.. code-block:: php
+
+  $connectionString = $this->getHelper('database')->getMysqlClientToolConnectionString();
+
+Get PDO DSN:
+
+.. code-block:: php
+
+  $dsn = $this->getHelper('database')->dsn();
+
+Return value of a MySQL variable:
+
+.. code-block:: php
+
+  $waitTimeout = $this->getHelper('database')->getMysqlVariableValue('wait_timeout');
+
 ----------------
 Parameter Helper
 ----------------
