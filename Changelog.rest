@@ -1,3 +1,16 @@
+1.78.0 (15.09.2013)
+-------------------
+
+* New database console helper
+  with new functions (by Dmitriy Zavalkin):
+  - mysqlUserHasPrivilege
+  - getMysqlVariableValue
+
+* Feature: #212 admin:user:create - allow assigning an existing role (by Alexander Menk)
+* Fixed: Project configuration loader
+* Fixed: LogicException thrown by script:repo:list where no script directories exist (by David Alger)
+* Fixed issue #185 - Dont instantiate classes when checking inheritance (by Luke Rotherfield)
+
 1.77.1 (02.09.2013)
 -------------------
 
