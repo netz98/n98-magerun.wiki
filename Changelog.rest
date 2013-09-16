@@ -1,3 +1,12 @@
+1.78.1 (16.09.2013)
+-------------------
+
+* Fixed Issue #219 - db:import with no arguments throws PHP Warnings
+* Support "~" in --root-path option
+* sys:setup:run - Better error printing
+* Check edition for enterprise only commands. Hide in Magento CE. 
+* Updated 3rt party dependencies
+
 1.78.0 (15.09.2013)
 -------------------
 
