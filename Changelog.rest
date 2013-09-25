@@ -1,3 +1,9 @@
+1.78.3 (25.09.2013)
+-------------------
+
+* Added Magento CE 1.8.0.0 as installer source
+* Fixed issue #222 (by Marc Harding)
+
 1.78.2 (23.09.2013)
 -------------------
 
