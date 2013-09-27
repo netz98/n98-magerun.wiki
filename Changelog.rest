@@ -1,3 +1,9 @@
+1.78.4 (27.09.2013)
+-------------------
+
+* Fixed config merging of project specific configs
+* Fix for issue #202 (by David Alger)
+
 1.78.3 (25.09.2013)
 -------------------
 
