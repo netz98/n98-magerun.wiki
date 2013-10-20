@@ -8,7 +8,7 @@
 * dev:module:create command -> Replaced hard coded year with a dynamic version.
 * Added cast_to_array twig filter
 * Added help texts for most commands
-* #228 - Command "config:delete" does not support wildcard *
+* #228 - Command "config:delete" does not support wildcards
 
 1.79.0 (03.10.2013)
 -------------------
