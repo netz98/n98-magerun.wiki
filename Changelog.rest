@@ -1,3 +1,15 @@
+1.81.0 (28.10.2013)
+-------------------
+
+* script command: Do not prompt for variables, defined with "--define" option.
+* script command: Added support for choices
+* script command: Fixed resolution of other variables
+* Added --define option to script:repo:run command
+* Updated Symfony dependencies
+* Fix flush to use Enterprise_PageCache_Model_Cache only for 1.11 and up (by Jay Becker)
+* Added an '--add-routines' option to db:dump command. (by Pieter Hoste)
+* #238 - Enable symlinks globally, with interactive
+
 1.80.0 (20.10.2013)
 -------------------
 
