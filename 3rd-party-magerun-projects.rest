@@ -33,6 +33,9 @@ MageRun Addons by Kalen Jordan
 MageRun Addons by Christian Münch
   https://github.com/cmuench/cmuench-magerun-addons/
 
+Cache Benchmark Module by Christian Münch
+  https://github.com/cmuench/magerun-module-cache-benchmark
+
 ---------
 Tutorials
 ---------
