@@ -21,6 +21,9 @@ Deployment
 Magento Development and Deployment Toolkit using Phing.
   https://github.com/degdigital/Phingento
 
+n98-magerun support for Capistrano 3.x
+  http://rubygems.org/gems/capistrano-magerun
+
 -------
 Modules
 -------
