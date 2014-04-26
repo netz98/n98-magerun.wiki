@@ -43,6 +43,9 @@ Cache Benchmark Module by Christian Münch
 Magento Modules with embedded n98-magerun module
 ------------------------------------------------
 
+AOE ClassPathCache
+   https://github.com/aoemedia/aoe_classpathcache
+
 LimeSoda Environment Configuration
    https://github.com/LimeSoda/LimeSoda_EnvironmentConfiguration
 
