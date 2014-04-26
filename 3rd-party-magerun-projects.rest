@@ -39,6 +39,9 @@ MageRun Addons by Christian Münch
 Cache Benchmark Module by Christian Münch
   https://github.com/cmuench/magerun-module-cache-benchmark
 
+HarrisStreet ImpEx for Magento
+  https://github.com/Zookal/HarrisStreet-ImpEx
+
 ------------------------------------------------
 Magento Modules with embedded n98-magerun module
 ------------------------------------------------
