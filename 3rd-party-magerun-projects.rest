@@ -39,6 +39,13 @@ MageRun Addons by Christian Münch
 Cache Benchmark Module by Christian Münch
   https://github.com/cmuench/magerun-module-cache-benchmark
 
+------------------------------------------------
+Magento Modules with embedded n98-magerun module
+------------------------------------------------
+
+LimeSoda Environment Configuration
+   https://github.com/LimeSoda/LimeSoda_EnvironmentConfiguration
+
 ---------
 Tutorials
 ---------
