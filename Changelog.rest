@@ -1,3 +1,15 @@
+1.88.0 (28.04.2014)
+-------------------
+
+* New command dev:translate:set
+* #149 Command for dumping media directory
+* #309 N98\Magento\Application::_initMagento1()
+* #310 Export inline translation to CSV (by Alexander Menk)
+* #316 db:import dump optimization (--optimize) - small fixes (by Alexander Menk)
+* #319 dev:module:rewrite:list does not list autoload rewrites in community folder
+* #320 Fixing minor grammatical error (by Chris Jones)
+* Updated 3rd party dependencies
+
 1.87.0 (17.03.2014)
 -------------------
 
