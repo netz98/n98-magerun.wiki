@@ -51,6 +51,7 @@ n98-magerun
 
 * db:console
 * db:drop
+* db:create
 * db:dump
 * db:import
 * db:info
