@@ -42,6 +42,9 @@ Cache Benchmark Module by Christian Münch
 HarrisStreet ImpEx for Magento
   https://github.com/Zookal/HarrisStreet-ImpEx
 
+Magerun Addons by Creatuity
+  https://github.com/creatuity/magerun-creatuity
+
 ------------------------------------------------
 Magento Modules with embedded n98-magerun module
 ------------------------------------------------
