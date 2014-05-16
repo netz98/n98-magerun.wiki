@@ -160,7 +160,7 @@ Lists all installed modules with codepool and version
 
 ::
 
-    n98-magerun.phar system:modules:list
+    n98-magerun.phar sys:modules:list
 
 Magento stores
 """"""""""""""
