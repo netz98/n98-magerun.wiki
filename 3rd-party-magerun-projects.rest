@@ -15,7 +15,7 @@ Simple shell install script for n98-magerun
   https://github.com/technodelight/magerun_shell_script_installer
 
 FreeBSD Port
-http://www.freshports.org/sysutils/n98-magerun
+  http://www.freshports.org/sysutils/n98-magerun
 
 ----------
 Deployment
