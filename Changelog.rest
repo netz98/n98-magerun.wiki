@@ -1,3 +1,20 @@
+1.90.0 (01.06.2014)
+-------------------
+
+* #293 Some support magento table prefix Issue (by Alexandr Vronskiy)
+* #338 db:drop should have an option to drop all tables instead of dropping the database (by Fabrizio Branca)
+* #343 Adds Command for External Magento Connect Validation (by Alan Storm)
+* #346 Fix for "extension on GitHub" markdown. (by Andrea De Pirro)
+* #348 Add encryption key to generate command (by Kristof Fooman)
+* #349 sys:compare-versions minor mods (by Aydin Hassan)
+* #350 New command to remove attributes (by Aydin Hassan)
+* #354 Restore autoloaders after loading Magento (by Maarten van Schaik and Melvyn Sopacua)
+* #355 Implement drop support for db:import (by Melvyn Sopacua)
+* Added --log-junit option to sys:setup:compare-versions command (by Christian Münch)
+* Complete rewrite of sys:check command (by Christian Münch)
+* More debug messages if -vvv option is set.
+* Updated 3rd party components (Symfony, Faker, PHPUnit)
+
 1.89.0 (15.05.2014)
 -------------------
 
