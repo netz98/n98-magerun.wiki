@@ -19,7 +19,7 @@ Print database informations
 
 ::
 
-    n98-magerun.phar database:info
+    n98-magerun.phar db:info
 
 The command output looks like this::
 
@@ -41,13 +41,13 @@ Dump database
 
 Direct dump with `mysqldump`::
 
-    n98-magerun.phar database:dump
+    n98-magerun.phar db:dump
 
 The command will ask for the dump filename.
 
 Only the mysqldump command::
 
-    n98-magerun.phar database:dump --only-command
+    n98-magerun.phar db:dump --only-command
 
 Global Config Commands
 ----------------------
