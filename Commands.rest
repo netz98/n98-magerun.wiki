@@ -142,7 +142,7 @@ Toggle maintenance mode
 
 ::
 
-    n98-magerun.phar system:maintenance
+    n98-magerun.phar sys:maintenance
 
 Magento system infos
 """"""""""""""""""""
@@ -151,7 +151,7 @@ Provides infos like the edition and version or the configured cache backends.
 
 ::
 
-    n98-magerun.phar system:info
+    n98-magerun.phar sys:info
 
 Magento modules
 """""""""""""""
@@ -169,7 +169,7 @@ Lists all store views.
 
 ::
 
-    n98-magerun.phar system:store:list
+    n98-magerun.phar sys:store:list
 
 Run Setup Scripts
 """""""""""""""""
@@ -178,7 +178,7 @@ Runs all setup scripts (no need to call frontend). This command is useful if you
 
 .. code-block:: bash
 
-    n98-magerun.phar system:run-setup-scripts
+    n98-magerun.phar sys:run-setup-scripts
 
 Developer Commands
 ------------------
