@@ -48,6 +48,9 @@ HarrisStreet ImpEx for Magento
 Magerun Addons by Creatuity
   https://github.com/creatuity/magerun-creatuity
 
+LimeSoda Environment Configuration
+  https://github.com/LimeSoda/LimeSoda_EnvironmentConfiguration
+
 -----------
 IDE Support
 -----------
