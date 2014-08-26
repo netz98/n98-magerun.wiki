@@ -40,12 +40,15 @@ System Wide Config
 
 A system wide configuration can be placed in **/etc/n98-magerun.yaml**
 
+%windir%\n98-magerun.yaml (only Microsoft Windows)
 
 -----------
 User Config
 -----------
 
 Place your config in your home directory **~/.n98-magerun.yaml**
+
+%userprofile%\n98-magerun.yaml (only Microsoft Windows)
 
 --------------
 Project Config
