@@ -75,6 +75,8 @@ There are currently three possible base folders where you can place your modules
 * /usr/local/share/n98-magerun/modules
 * ~/.n98-magerun/modules
 * MAGENTO_ROOT/lib/n98-magerun/modules
+* %windir%\n98-magerun\modules (only Microsoft Windows)
+* %userprofile%\n98-magerun\modules (only Microsoft Windows)
 
 ## Module Best Practices
 
