@@ -6,7 +6,7 @@ Distribution process
 You
 ***
 
-* forks the repo
+* fork the repo
 * Merge develop branch (to be up to date)
 * Add your features
 * Document new command/feature in readme.rst file
