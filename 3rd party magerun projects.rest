@@ -1,0 +1,82 @@
+------------
+Provisioning
+------------
+
+A Chef cookbook to install and configure n98-magerun.phar
+  https://github.com/rjocoleman/magerun-chef
+
+A Chef cookbook to install and use n98-magerun.phar via an LWRP
+  https://github.com/ffuenf/chef-magerun
+
+A Puppet module to install and configure n98-magerun.phar
+  https://github.com/cmuench/puppet-n98magerun
+
+Simple shell install script for n98-magerun
+  https://github.com/technodelight/magerun_shell_script_installer
+
+FreeBSD Port
+  http://www.freshports.org/sysutils/n98-magerun
+
+----------
+Deployment
+----------
+
+Magento Development and Deployment Toolkit using Phing.
+  https://github.com/degdigital/Phingento
+
+n98-magerun support for Capistrano 3.x
+  http://rubygems.org/gems/capistrano-magerun
+
+-------
+Modules
+-------
+
+For installation see: [[Modules]]
+
+MageRun Addons by Kalen Jordan
+  https://github.com/kalenjordan/magerun-addons
+
+MageRun Addons by Christian Münch
+  https://github.com/cmuench/cmuench-magerun-addons/
+
+Cache Benchmark Module by Christian Münch
+  https://github.com/cmuench/magerun-module-cache-benchmark
+
+HarrisStreet ImpEx for Magento
+  https://github.com/Zookal/HarrisStreet-ImpEx
+
+Magerun Addons by Creatuity
+  https://github.com/creatuity/magerun-creatuity
+
+LimeSoda Environment Configuration
+  https://github.com/LimeSoda/LimeSoda_EnvironmentConfiguration
+
+MageRun Addons by Peter Jaap
+  https://github.com/peterjaap/magerun-addons
+
+-----------
+IDE Support
+-----------
+
+Magerun Helper for Sublime Text 3
+  https://sublime.wbond.net/packages/MagerunCommander
+
+Magicento (via script feature)
+  http://magicento.com/
+
+------------------------------------------------
+Magento Modules with embedded n98-magerun module
+------------------------------------------------
+
+AOE ClassPathCache
+   https://github.com/aoemedia/aoe_classpathcache
+
+LimeSoda Environment Configuration
+   https://github.com/LimeSoda/LimeSoda_EnvironmentConfiguration
+
+---------
+Tutorials
+---------
+
+A “flash” Magento Quickies series on the powerful N98-Magerun command line tool.
+  http://alanstorm.com/category/magento#magerun
