@@ -51,7 +51,7 @@ Magerun Addons by Creatuity
 LimeSoda Environment Configuration
   https://github.com/LimeSoda/LimeSoda_EnvironmentConfiguration
 
-MageRun Addons by Peter Jaap
+MageRun Addons by Peter Jaap Blaakmeer
   https://github.com/peterjaap/magerun-addons
 
 -----------
