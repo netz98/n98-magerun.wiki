@@ -54,6 +54,9 @@ LimeSoda Environment Configuration
 MageRun Addons by Peter Jaap Blaakmeer
   https://github.com/peterjaap/magerun-addons
 
+MageRun Addons by DEG Digital
+  https://github.com/degdigital/magerun-commands
+
 -----------
 IDE Support
 -----------
