@@ -100,3 +100,21 @@ Get Magento Root-Folder
    <?php
  
    $rootFolder = $this->getApplication()->getMagentoRootFolder();
+
+
+Enterprise Edition Only Commands
+--------------------------------
+
+Add isEnable method to your command.
+
+.. code-block:: php
+
+    <?php
+
+    /**
+     * @return bool
+     */
+    public function isEnabled()
+    {
+        return $this->getApplication()->isMagentoEnterprise();
+    }
