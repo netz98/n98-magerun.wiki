@@ -57,6 +57,9 @@ MageRun Addons by Peter Jaap Blaakmeer
 MageRun Addons by DEG Digital
   https://github.com/degdigital/magerun-commands
 
+Magento Project Mess Detector by AOE
+  https://github.com/aoepeople/mpmd
+
 -----------
 IDE Support
 -----------
