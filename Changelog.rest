@@ -1,3 +1,22 @@
+-------------------
+1.93.0 (07.12.2014)
+-------------------
+
+* #399 Admin user unlock [EE only] (by Steve Robbins)
+* #415 Clean multiple caches at once (by Michael Barrett)
+* #418 Use already instantiated cache object. (by Alan Storm)
+* #421 enable or disable a module based on name or codepool (by Steve Robbins)
+* #423 db:import --drop does not take into account the "only-command" option (by Michael Lühr)
+* #429 Install command ignores skin folder of 1.9.0.0 sample data (by Vinai Kopp)
+* #435 New db:status and db:variable commands (by Cyrill Schumacher)
+* #436 Alternative Installation Port is not respected (by Christian Münch)
+* #440 Added Magento CE 1.9.1.0 to installer (by Rouven Rieker)
+* Minor documentation corrections (by  Jaik Dean)
+* Refactored db:maintain:check-tables to allow InnoDB and Memory tables to be optimized. (by Cyrill Schumacher)
+* Bash completion - change regexp condition to string contains. (by Paweł Bogut)
+* Updated Symfony components to V2.6
+* Updated locked phpunit version.
+
 1.92.0 (26.10.2014)
 -------------------
 
