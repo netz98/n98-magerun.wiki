@@ -60,6 +60,9 @@ MageRun Addons by DEG Digital
 Magento Project Mess Detector by AOE
   https://github.com/aoepeople/mpmd
 
+MageRun Addons by Yireo
+  https://github.com/yireo/magerun-addons
+
 -----------
 IDE Support
 -----------
