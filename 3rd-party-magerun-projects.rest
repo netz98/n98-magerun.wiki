@@ -63,6 +63,9 @@ Magento Project Mess Detector by AOE
 MageRun Addons by Yireo
   https://github.com/yireo/magerun-addons
 
+Webgriffe_Golive by Alessandro Ronchi
+  https://github.com/aleron75/Webgriffe_Golive/tree/n98module
+
 -----------
 IDE Support
 -----------
