@@ -66,6 +66,9 @@ MageRun Addons by Yireo
 Webgriffe_Golive by Alessandro Ronchi
   https://github.com/aleron75/Webgriffe_Golive/tree/n98module
 
+Magerun Download Remote Media by Meanbee
+  https://github.com/meanbee/download-remote-media
+
 -----------
 IDE Support
 -----------
