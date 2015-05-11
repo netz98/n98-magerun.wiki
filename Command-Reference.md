@@ -17,6 +17,7 @@ n98-magerun
 * admin:notifications
 * admin:user:change-password
 * admin:user:create
+* admin:user:delete
 * admin:user:list
 
 **cache:**
@@ -1364,6 +1365,32 @@ admin:user:create
 * Is multiple: no
 * Description: Force magento root dir. No auto detection
 * Default: `NULL`
+
+admin:user:delete
+-----------------
+
+* Description: Delete admin user.
+* Usage: `admin:user:delete [-f|--force] [id]`
+* Aliases: <none>
+
+//@todo nice format 
+
+Arguments:
+ id                    Username or Email
+
+Options:
+ --force (-f)          Force
+ --help (-h)           Display this help message
+ --quiet (-q)          Do not output any message
+ --verbose (-v|vv|vvv) Increase the verbosity of messages: 1 for normal output, 2 for more verbose output and 3 for debug
+ --version (-V)        Display this application version
+ --ansi                Force ANSI output
+ --no-ansi             Disable ANSI output
+ --no-interaction (-n) Do not ask any interactive question
+ --root-dir            Force magento root dir. No auto detection
+ --skip-config         Do not load any custom config.
+ --skip-root-check     Do not check if n98-magerun runs as root
+
 
 admin:user:list
 ---------------
