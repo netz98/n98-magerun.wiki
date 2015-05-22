@@ -8,7 +8,7 @@ Download phar file
 
 ::
 
-    wget https://github.com/netz98/n98-magerun/raw/master/n98-magerun.phar
+    wget http://files.magerun.net/n98-magerun-latest.phar
 
 You can make the .phar file executable.
 
