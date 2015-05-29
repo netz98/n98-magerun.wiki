@@ -75,6 +75,9 @@ Magerun Addons by daim2k5
 FIREGENTO EAVCleaner
   https://github.com/magento-hackathon/EAVCleaner
 
+MageScan by Steve Robbins
+  https://github.com/steverobbins/magescan
+
 -----------
 IDE Support
 -----------
