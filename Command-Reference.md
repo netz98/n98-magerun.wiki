@@ -104,12 +104,6 @@ n98-magerun
 
 * local-config:generate
 
-**n98:**
-
-* n98:db:truncate-tables
-* n98:doc:generate
-* n98:qa:check-documentation
-
 **sys:**
 
 * sys:check
