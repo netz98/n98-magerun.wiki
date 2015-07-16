@@ -78,6 +78,8 @@ There are currently three possible base folders where you can place your modules
 * %windir%\n98-magerun\modules (only Microsoft Windows)
 * %userprofile%\n98-magerun\modules (only Microsoft Windows)
 
+These folders do not always exist and may need to be created. It is also wise to update `n98-magerun self-update` before adding modules.
+
 ## Module Best Practices
 
 Modules are available since version 1.72.0.
