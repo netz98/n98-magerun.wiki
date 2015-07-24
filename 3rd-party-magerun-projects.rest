@@ -17,6 +17,9 @@ Simple shell install script for n98-magerun
 FreeBSD Port
   http://www.freshports.org/sysutils/n98-magerun
 
+Ansible Role
+  https://github.com/bennoislost/ansible-role-n98-magerun
+
 ----------
 Deployment
 ----------
