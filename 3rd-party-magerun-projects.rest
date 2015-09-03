@@ -81,6 +81,9 @@ FIREGENTO EAVCleaner
 MageScan by Steve Robbins
   https://github.com/steverobbins/magescan
 
+Magerun DB Cleaner by Steve Robbins
+  https://github.com/steverobbins/Magerun-DBClean
+
 -----------
 IDE Support
 -----------
