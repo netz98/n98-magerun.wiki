@@ -84,6 +84,9 @@ MageScan by Steve Robbins
 Magerun DB Cleaner by Steve Robbins
   https://github.com/steverobbins/Magerun-DBClean
 
+Modman Command by Fruitcake Studio
+  https://github.com/fruitcakestudio/magerun-modman
+
 -----------
 IDE Support
 -----------
