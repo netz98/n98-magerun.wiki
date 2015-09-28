@@ -1,4 +1,4 @@
 
 ***
 
-For further information visit our blog (http://magerun.net). 
+For more information visit our blog (http://magerun.net). 
