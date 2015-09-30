@@ -367,7 +367,7 @@ install
 -------
 
 * Description: Install magento
-* Usage: `install [--magentoVersion[="..."]] [--magentoVersionByName[="..."]] [--installationFolder[="..."]] [--dbHost[="..."]] [--dbUser[="..."]] [--dbPass[="..."]] [--dbName[="..."]] [--installSampleData[="..."]] [--useDefaultConfigParams[="..."]] [--baseUrl[="..."]] [--replaceHtaccessFile[="..."]]`
+* Usage: `install [--magentoVersion[="..."]] [--magentoVersionByName[="..."]] [--installationFolder[="..."]] [--dbHost[="..."]] [--dbUser[="..."]] [--dbPass[="..."]] [--dbName[="..."]] [--dbPort[="..."]] [--dbPrefix[="..."]] [--installSampleData[="..."]] [--useDefaultConfigParams[="..."]] [--baseUrl[="..."]] [--replaceHtaccessFile[="..."]] [--noDownload] [--only-download] [--forceUseDb[="..."]]`
 * Aliases: <none>
 
 ### Options:
@@ -440,6 +440,26 @@ install
 * Is value required: no
 * Is multiple: no
 * Description: Database name
+* Default: `NULL`
+
+**dbPort:**
+
+* Name: `--dbPort`
+* Shortcut: <none>
+* Accept value: yes
+* Is value required: no
+* Is multiple: no
+* Description: Database port
+* Default: 3306
+
+**dbPrefix:**
+
+* Name: `--dbPrefix`
+* Shortcut: <none>
+* Accept value: yes
+* Is value required: no
+* Is multiple: no
+* Description: Table prefix
 * Default: `NULL`
 
 **installSampleData:**
