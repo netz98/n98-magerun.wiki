@@ -502,6 +502,36 @@ install
 * Description: Generate htaccess file (for non vhost environment)
 * Default: `NULL`
 
+**noDownload:**
+
+* Name: `--noDownload`
+* Shortcut: <none>
+* Accept value: no
+* Is value required: no
+* Is multiple: no
+* Description: If set skips download step. Used when installationFolder is already a Magento installation that has to be installed on the given database.
+* Default: `NULL`
+
+**only-download:**
+
+* Name: `--only-download`
+* Shortcut: <none>
+* Accept value: no
+* Is value required: no
+* Is multiple: no
+* Description: Downloads (and extracts) source code.
+* Default: `NULL`
+
+**forceUseDb:**
+
+* Name: `--forceUseDb`
+* Shortcut: <none>
+* Accept value: yes
+* Is value required: no
+* Is multiple: no
+* Description: If --noDownload passed, force to use given database if it already exists.
+* Default: `NULL`
+
 **help:**
 
 * Name: `--help`
