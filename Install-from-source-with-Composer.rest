@@ -23,7 +23,7 @@ or
     #. Download composer
     curl -s https://getcomposer.org/installer | php
 
-    #. Fetch package via composer create-project
+    #. Fetch package and install dependencies via composer create-project
     php -f ./composer.phar -- create-project n98/magerun <folder>
 
     #. Run cli.php
