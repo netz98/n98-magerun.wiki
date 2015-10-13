@@ -10,8 +10,11 @@ Install from source with Composer
     #. Download composer
     curl -s https://getcomposer.org/installer | php
 
-    #. Let composer do all the work for you
+    #. Install dependencies via composer
     php -f ./composer.phar -- install
+
+    #. Run cli.php
+    php -f bin/n98-magerun --
 
 or
 
