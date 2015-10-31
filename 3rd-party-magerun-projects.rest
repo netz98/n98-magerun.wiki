@@ -87,6 +87,9 @@ Magerun DB Cleaner by Steve Robbins
 Modman Command by Fruitcake Studio
   https://github.com/fruitcakestudio/magerun-modman
 
+Magedownload CLI by Steve Robbins
+  https://github.com/steverobbins/magedownload-cli
+
 -----------
 IDE Support
 -----------
