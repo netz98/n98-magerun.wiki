@@ -90,6 +90,9 @@ Modman Command by Fruitcake Studio
 Magedownload CLI by Steve Robbins
   https://github.com/steverobbins/magedownload-cli
 
+Magerun Addons by jhoelzl
+  https://github.com/jhoelzl/magerun-addons
+
 -----------
 IDE Support
 -----------
