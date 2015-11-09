@@ -93,6 +93,9 @@ Magedownload CLI by Steve Robbins
 Magerun Addons by jhoelzl
   https://github.com/jhoelzl/magerun-addons
 
+Unhack the Core by Phillip Jackson
+  https://github.com/philwinkle/unhack-core
+
 -----------
 IDE Support
 -----------
