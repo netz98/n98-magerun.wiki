@@ -96,6 +96,9 @@ Magerun Addons by jhoelzl
 Unhack the Core by Phillip Jackson
   https://github.com/philwinkle/unhack-core
 
+Magerun Addons by Mothership
+  https://github.com/mothership-gmbh/magerun_mothership
+
 -----------
 IDE Support
 -----------
