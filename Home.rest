@@ -11,6 +11,8 @@ Welcome to the n98-magerun wiki!
 - [[Usage-Examples]]
 - [[File System Permissions]]
 - [[3rd Party Magerun Projects]]
+- [[Project-Developers]]
+
 For Developers:
 
 - [[Contribution Process]]
