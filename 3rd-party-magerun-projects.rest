@@ -99,6 +99,9 @@ Unhack the Core by Phillip Jackson
 Magerun Addons by Mothership
   https://github.com/mothership-gmbh/magerun_mothership
 
+Magerun Modman Command by Fruitcake Studio
+  https://github.com/fruitcakestudio/magerun-modman
+
 -----------
 IDE Support
 -----------
