@@ -102,6 +102,9 @@ Magerun Addons by Mothership
 Magerun Modman Command by Fruitcake Studio
   https://github.com/fruitcakestudio/magerun-modman
 
+Hypernode Magerun Addons
+  https://github.com/Hypernode/hypernode-magerun
+
 -----------
 IDE Support
 -----------
