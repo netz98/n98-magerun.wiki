@@ -105,6 +105,9 @@ Magerun Modman Command by Fruitcake Studio
 Hypernode Magerun Addons
   https://github.com/Hypernode/hypernode-magerun
 
+Wizkunde Magerun Addons
+  https://bitbucket.org/wizkunde/magerun-commands
+
 -----------
 IDE Support
 -----------
