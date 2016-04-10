@@ -1,3 +1,62 @@
+1.97.12 (14.03.2016)
+--------------------
+
+* #789 Add --errors-only and exist status in sys:setup:compare-version (by Luke Rodgers)
+* #785 fix cron expression parsing (by Dariusz Maciejewski and Tom Klingenberg)
+* #782 Improve Phpunit integration for magerun extension developers (by Jeroen Boersma)
+* #778 Move ignored tables to the end of the command in db:dump (by Luke Rodgers)
+* #771 Fix sed iconv encoding error on Mac OSX in db:dump (by Luke Rodgers)
+* #772 Fix undefined "io" helper (by Tom Klingenberg)
+* #768 Report init exceptions to stderr (by Tom Klingenberg)
+* #717 Check requirements in db:dump (by Tom Klingenberg)
+* #764 Sanitize module properties in dev:module:list (by Ben McManus)
+
+
+1.97.11 (29.01.2016)
+--------------------
+
+* #758 Add Magento 1.9.2.3 (by Tom Klingenberg)
+* improved bash autocompletion file (by Tom Klingenberg)
+* #752 Fix install cmd fails using custom PHP binary (by Jacob Siefer)
+* #748 Non-zero exit status with module rewrite conflict (by Steve Robbins)
+* #747 Fix uncaught TypeError in sys:setup:incremental (by Tom Richards)
+* #746 Untry composer required version (by Tom Klingenberg)
+
+
+1.97.10 (06.01.2016)
+--------------------
+
+* #746 Try composer required version (reported by Vinai Kopp)
+
+
+1.97.9 (05.01.2016)
+-------------------
+
+* #741 Fix remove customer exec dependency (by Tom Klingenberg)
+* #745 Fix Sys:cron:run all marked with [1] (by Christian Münch)
+* Test and code improvements (by Tom Klingenberg)
+
+
+1.97.8 (23.12.2015)
+-------------------
+
+* #727 Fix sys:cron:list cron expression display (by Robbie Averill)
+* #736 Fix missing Admin store in dev:template-hints (by Steve Robbins)
+* #733 Fix extenions:search display (by EmPeWe)
+* #732 Fix DB:console unknown variable (reported by robinero)
+* #729 Fix YAML::parse input type (by Dane MacMillan)
+
+
+1.97.7 (07.11.2015)
+-------------------
+
+* #724 Add missing versions from magento-mirror (by Fabrizio Branca)
+* #722 Magento downloads are no longer working from magentocommerce.com (by Tom Klingenberg)
+* #720 Add Info notice if dev:class:lookup returns a non-existent class (by Robbie Averill)
+* Improve installer magento version switch argument parsing (by Tom Klingenberg)
+
+
+
 1.97.6 (31.10.2015)
 -------------------
 
