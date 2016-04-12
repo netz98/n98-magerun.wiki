@@ -63,6 +63,7 @@ Example::
             dist:
               url: http://www.myserver.example.com/magento-1.7.0.0.tar.gz
               type: tar
+              shasum: 4abf582992311935cf1edcd888bf9024bc752cdf
             extra:
               sample-data: sample-data-1.6.1.0
 
@@ -70,7 +71,8 @@ Example::
             version: 1.9.1.0
             dist:
               url: file:///home/cmuench/magento-1.9.1.0.tar.gz
-              type: tar 
+              type: tar
+              shasum: 8a93762d4897203dd77e3a527887199f66620678
             extra:
               sample-data: my-sample-data-1.9.1.0
 
@@ -79,4 +81,5 @@ Example::
             version: 1.9.1.0
             dist:
               url: file:///home/cmuench/my-sample-data-1.9.1.0.tar.gz
-              type: tar 
+              type: tar
+              shasum: 4abf582992311935cf1edcd888bf9024bc752cdf
