@@ -8,19 +8,19 @@ Download phar file
 
 ::
 
-    wget http://files.magerun.net/n98-magerun-latest.phar
+    wget http://files.magerun.net/n98-magerun.phar
 
 You can make the .phar file executable.
 
 ::
 
-    chmod +x ./n98-magerun-latest.phar
+    chmod +x ./n98-magerun.phar
 
 If you wan't to use command system wide you can copy it to `/usr/local/bin`.
 
 ::
 
-    sudo cp ./n98-magerun-latest.phar /usr/local/bin/n98-magerun
+    sudo cp ./n98-magerun.phar /usr/local/bin/n98-magerun
 
 From source with composer
 """""""""""""""""""""""""
@@ -41,12 +41,12 @@ From source with composer
 
     php bin/n98-magerun
 
-It's recommendet to install the .phar file system wide.
+It's recommended to install the .phar file system wide.
 
 Update
 ------
 
-Since version 1.1.0 we deliver a self-update script within the phar file::
+Since version 1.1.0 we deliver a self-update command:
 
     n98-magerun.phar self-update
 
