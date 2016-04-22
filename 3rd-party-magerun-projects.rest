@@ -108,6 +108,8 @@ Hypernode Magerun Addons
 Wizkunde Magerun Addons
   https://bitbucket.org/wizkunde/magerun-commands
 
+Accolades SEO Checkup
+  https://github.com/Accolades/SEO_Checkup
 -----------
 IDE Support
 -----------
