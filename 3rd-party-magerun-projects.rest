@@ -110,6 +110,9 @@ Wizkunde Magerun Addons
 
 Accolades SEO Checkup
   https://github.com/Accolades/SEO_Checkup
+
+GMdotnet_MagerunAddons
+  http://www.giuseppemorelli.net/progetti/gmdotnet_magerunaddons/
 -----------
 IDE Support
 -----------
