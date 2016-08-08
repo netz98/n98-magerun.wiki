@@ -183,7 +183,7 @@ Runs all setup scripts (no need to call frontend). This command is useful if you
 Developer Commands
 ------------------
 
-Toogle Template Hints
+Toggle Template Hints
 """""""""""""""""""""
 
 Toggle debug template hints settings of a store
@@ -192,7 +192,7 @@ Toggle debug template hints settings of a store
 
     n98-magerun.phar dev:template-hints <store_code>
 
-Toogle Template Hints Blocks
+Toggle Template Hints Blocks
 """"""""""""""""""""""""""""
 
 Toggle debug template hints blocks settings of a store
