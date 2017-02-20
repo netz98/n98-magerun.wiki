@@ -106,7 +106,7 @@ Hypernode Magerun Addons
   https://github.com/Hypernode/hypernode-magerun
 
 Wizkunde Magerun Addons
-  https://bitbucket.org/wizkunde/magerun-commands
+  https://github.com/Wizkunde/magerun-commands
 
 Accolades SEO Checkup
   https://github.com/Accolades/SEO_Checkup
