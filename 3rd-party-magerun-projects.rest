@@ -113,6 +113,10 @@ Accolades SEO Checkup
 
 GMdotnet_MagerunAddons
   http://www.giuseppemorelli.net/progetti/gmdotnet_magerunaddons/
+
+Djfordz MagerunAddons
+  https://github.com/djfordz/magerun-addons
+
 -----------
 IDE Support
 -----------
