@@ -72,9 +72,6 @@ Webgriffe_Golive by Alessandro Ronchi
 Magerun Download Remote Media by Meanbee
   https://github.com/meanbee/download-remote-media
 
-Magerun Addons by daim2k5
-  https://github.com/daim2k5/magerun-addons
-
 FIREGENTO EAVCleaner
   https://github.com/magento-hackathon/EAVCleaner
 
