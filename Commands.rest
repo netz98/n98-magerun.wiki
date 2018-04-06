@@ -52,6 +52,7 @@ For deveopment/staging::
 
     n98-magerun.phar db:dump --strip="@development"
 Useful for deploying to staging server where you don't want customer data/orders
+
 Global Config Commands
 ----------------------
 
