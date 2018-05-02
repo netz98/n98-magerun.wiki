@@ -49,4 +49,4 @@ Example:
           tables: "foo bar @log"
         - id: "development_custom"
           description: "Removes logs and trade data so developers do not have to work with real customer data"
-          tables: "@trade @stripped @n98"
+          tables: "@development @n98"
