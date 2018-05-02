@@ -47,6 +47,6 @@ Example:
         - id: "foo"
           description: "Mix groups and single table names"
           tables: "foo bar @log"
-        - id: "development"
+        - id: "development_custom"
           description: "Removes logs and trade data so developers do not have to work with real customer data"
           tables: "@trade @stripped @n98"
