@@ -5,7 +5,7 @@ The message indicates, that n98-magerun found a folder on your system which is u
 
 When n98-magerun executes certain commands, a Magento instance is initialized. But this instance uses another var folder, as indicated.
 
-In that case, cache clearing might not have any effect on your website, as magerun is using a different folder.'));
+In that case, cache clearing might not have any effect on your website, as magerun is using a different folder.
 
 If this is the case, make sure that your webserver can access the configured var folder.
 
