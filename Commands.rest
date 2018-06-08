@@ -80,16 +80,16 @@ List magento cache status
 
     n98-magerun.phar cache:list
 
-Clear magento cache
+Clean magento cache
 """""""""""""""""""
 
 ::
 
-    n98-magerun.phar cache:clear
+    n98-magerun.phar cache:clean
 
 Or only one cache type like i.e. full_page cache::
 
-   n98-magerun.phar cache:clear full_page
+   n98-magerun.phar cache:clean full_page
 
 List magento caches
 """""""""""""""""""
