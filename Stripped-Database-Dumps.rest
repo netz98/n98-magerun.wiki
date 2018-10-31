@@ -16,13 +16,21 @@ Example:
 
 Available Table Groups:
 
+* **@admin** Admin tables
 * **@log** Log tables
 * **@dataflowtemp** Temporary tables of the dataflow import/export tool
-* **@stripped** Standard definition for a stripped dump (logs and dataflow) (short for ``--strip="@log @dataflowtemp"``)
+* **@importexporttemp** Temporary tables of the Import/Export module
+* **@sessions** Database session tables
+* **@stripped** Standard definition for a stripped dump (logs, sessions, import/export and dataflow) (short for ``--strip="@log @dataflowtemp @importexporttemp @sessions"``)
 * **@sales** Sales data (orders, invoices, creditmemos etc)
-* **@customers** Customer data
+* **@customers** Customer data - Should not be used without @sales
+* **@emails** Email queue tables
+* **@newsletter** Newsletter subscriber data
 * **@trade** Current trade data (customers and orders). You usually do not want those in developer systems. (short for ``--strip="@customers @sales"``)
-* **@development** Removes logs and trade data so developers do not have to work with real customer data (short for ``--strip="@trade @stripped"`` => all of the above)
+* **@development** Removes admin users, logs, search, newsletter, emails and trade data so developers do not have to work with real customer data (short for ``--strip="@admin @trade @stripped @search @newsletter @emails"``)
+* **@ee_changelog** Changelog tables of new indexer since EE 1.13
+* **@search** Search related tables
+* **@idx** Tables with _idx suffix and index event tables
 
 See it in action:
 
