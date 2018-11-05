@@ -109,7 +109,7 @@ Accolades SEO Checkup
   https://github.com/Accolades/SEO_Checkup
 
 GMdotnet_MagerunAddons
-  http://www.giuseppemorelli.net/progetti/gmdotnet_magerunaddons/
+  https://github.com/gmdotnet/GMdotnet_MagerunAddons
 
 Djfordz MagerunAddons
   https://github.com/djfordz/magerun-addons
