@@ -11,7 +11,7 @@ Example:
 
 .. code-block:: sh
 
-   $ n98-magerun.phar db:dump --strip="dataflow_batch_export unimportant_module_* @log @stripped"
+   $ n98-magerun2.phar db:dump --strip="dataflow_batch_export unimportant_module_* @log @stripped"
 
 
 Available Table Groups:
