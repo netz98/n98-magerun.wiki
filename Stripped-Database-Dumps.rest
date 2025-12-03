@@ -40,7 +40,7 @@ http://youtu.be/ttjZHY6vThs
 Add your own groups
 -------------------
 
-You can extend or modify the groups by creating your own config **~/.n98-magerun.yaml** or project-specific config in **app/etc/n98-magerun.yaml** file.
+You can extend or modify the groups by creating your own config **~/.n98-magerun2.yaml** or project-specific config in **app/etc/n98-magerun2.yaml** file.
 
 Example:
 
